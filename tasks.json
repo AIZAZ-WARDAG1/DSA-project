@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build wxWidgets Project",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+  "hashtable.cpp",
+  "UserDashboardFrame.cpp",
+  "MyFrame.cpp",
+  "beckend.cpp",
+  "-mwindows",
+  "-o",
+  "hashtable.exe",
+  "-I", "D:/LIBRARIES/WXWIDGETS/include",
+  "-I", "D:/LIBRARIES/WXWIDGETS/lib/gcc_dll/mswud",
+  "-L", "D:/LIBRARIES/WXWIDGETS/lib/gcc_dll",
+  "-lwxmsw32ud_core",
+  "-lwxbase32ud",
+  "-lwxpngd",
+  "-lwxzlibd",
+  "-lwxregexud",
+  "-lwxexpatd",
+  "-lwxjpegd",
+  "-lwxtiffd",
+  "-lkernel32",
+  "-luser32",
+  "-lgdi32",
+  "-lcomdlg32",
+  "-ladvapi32",
+  "-lole32",
+  "-loleaut32",
+  "-luuid",
+  "-lcomctl32",
+  "-lshell32"
+],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"],
+      "detail": "Compiles the full wxWidgets project without relying on the active file"
+    }
+  ]
+}

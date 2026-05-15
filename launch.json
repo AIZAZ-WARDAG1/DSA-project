@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug wxWidgets App",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/hashtable.exe", // <-- Your output file
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": true,
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb.exe", // Adjust if needed
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ],
+      "preLaunchTask": "Build wxWidgets Project", // <-- Matches your task label
+      "internalConsoleOptions": "neverOpen"
+    }
+  ]
+}
+

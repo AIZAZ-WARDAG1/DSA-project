@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "D:/LIBRARIES/WXWIDGETS/include",
+                "D:/LIBRARIES/WXWIDGETS/lib/gcc_dll/mswud",
+                "${workspaceFolder}/**",
+                "D:/LIBRARIES/WXWIDGETS/include/wx/gtk/private"
+            ],
+            "defines": [
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "D:/G++/mingw64/bin/g++.exe",
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "gcc-x64"
+        }
+    ],
+    "version": 4
+}
